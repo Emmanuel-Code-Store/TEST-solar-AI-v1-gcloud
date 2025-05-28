@@ -1,0 +1,645 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - SolarScan AI</title>
+    <style>
+        /* Reset and base styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        /* Header styles */
+        header {
+            background-color: #1a73e8;
+            color: white;
+            padding: 20px 0;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+        }
+        
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            display: flex;
+            align-items: center;
+        }
+        
+        .logo-icon {
+            margin-right: 10px;
+            font-size: 28px;
+        }
+        
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+        
+        .nav-links li {
+            margin-left: 30px;
+        }
+        
+        .nav-links a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: opacity 0.3s;
+        }
+        
+        .nav-links a:hover {
+            opacity: 0.8;
+        }
+        
+        /* Hero section */
+        .hero {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #e3f2fd 0%, #bbdefb 100%);
+            text-align: center;
+        }
+        
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+            color: #0d47a1;
+        }
+        
+        .hero p {
+            font-size: 20px;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            color: #333;
+        }
+        
+        /* About section */
+        .about-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .section-title {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+        
+        .section-title h2 {
+            font-size: 36px;
+            color: #0d47a1;
+            margin-bottom: 15px;
+        }
+        
+        .section-title p {
+            font-size: 18px;
+            color: #666;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+        
+        .about-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .about-card {
+            background-color: #f5f9ff;
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .about-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+        }
+        
+        .about-card-icon {
+            font-size: 40px;
+            color: #1a73e8;
+            margin-bottom: 20px;
+        }
+        
+        .about-card h3 {
+            font-size: 22px;
+            margin-bottom: 15px;
+            color: #0d47a1;
+        }
+        
+        .about-card p {
+            color: #666;
+        }
+        
+        /* Technology section */
+        .technology-section {
+            padding: 80px 0;
+            background-color: #f5f9ff;
+        }
+        
+        .tech-container {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 40px;
+        }
+        
+        .tech-image {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .tech-image img {
+            width: 100%;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .tech-content {
+            flex: 1;
+            min-width: 300px;
+        }
+        
+        .tech-content h2 {
+            font-size: 36px;
+            color: #0d47a1;
+            margin-bottom: 20px;
+        }
+        
+        .tech-content p {
+            margin-bottom: 20px;
+            color: #555;
+        }
+        
+        .tech-features {
+            margin-top: 30px;
+        }
+        
+        .feature-item {
+            display: flex;
+            align-items: flex-start;
+            margin-bottom: 20px;
+        }
+        
+        .feature-icon {
+            color: #1a73e8;
+            font-size: 24px;
+            margin-right: 15px;
+            margin-top: 2px;
+        }
+        
+        .feature-text h4 {
+            font-size: 20px;
+            margin-bottom: 5px;
+            color: #0d47a1;
+        }
+        
+        /* Team section */
+        .team-section {
+            padding: 80px 0;
+            background-color: white;
+        }
+        
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-top: 60px;
+        }
+        
+        .team-member {
+            text-align: center;
+        }
+        
+        .team-photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin: 0 auto 20px;
+            border: 5px solid #e3f2fd;
+            transition: transform 0.3s;
+        }
+        
+        .team-member:hover .team-photo {
+            transform: scale(1.05);
+        }
+        
+        .team-member h3 {
+            font-size: 22px;
+            margin-bottom: 5px;
+            color: #0d47a1;
+        }
+        
+        .team-member p {
+            color: #666;
+            margin-bottom: 15px;
+        }
+        
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+        }
+        
+        .social-links a {
+            color: #1a73e8;
+            font-size: 20px;
+            transition: color 0.3s;
+        }
+        
+        .social-links a:hover {
+            color: #0d47a1;
+        }
+        
+        /* CTA section */
+        .cta-section {
+            padding: 80px 0;
+            background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 100%);
+            color: white;
+            text-align: center;
+        }
+        
+        .cta-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+        }
+        
+        .cta-section p {
+            font-size: 18px;
+            max-width: 700px;
+            margin: 0 auto 40px;
+        }
+        
+        .cta-button {
+            display: inline-block;
+            background-color: white;
+            color: #1a73e8;
+            padding: 15px 30px;
+            border-radius: 30px;
+            font-size: 18px;
+            font-weight: bold;
+            text-decoration: none;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        
+        .cta-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(0, 0, 0, 0.2);
+        }
+        
+        /* Footer */
+        footer {
+            background-color: #0d47a1;
+            color: white;
+            padding: 60px 0 30px;
+        }
+        
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .footer-column h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            position: relative;
+            padding-bottom: 10px;
+        }
+        
+        .footer-column h3::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 40px;
+            height: 2px;
+            background-color: #1a73e8;
+        }
+        
+        .footer-column ul {
+            list-style: none;
+        }
+        
+        .footer-column ul li {
+            margin-bottom: 10px;
+        }
+        
+        .footer-column a {
+            color: #bbdefb;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        
+        .footer-column a:hover {
+            color: white;
+        }
+        
+        .copyright {
+            text-align: center;
+            padding-top: 30px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            font-size: 14px;
+            color: #bbdefb;
+        }
+        
+        /* Responsive styles */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 36px;
+            }
+            
+            .hero p {
+                font-size: 18px;
+            }
+            
+            .section-title h2 {
+                font-size: 30px;
+            }
+            
+            .tech-container {
+                flex-direction: column;
+            }
+            
+            .nav-links {
+                display: none;
+            }
+            
+            .mobile-menu-btn {
+                display: block;
+                font-size: 24px;
+                color: white;
+                background: none;
+                border: none;
+                cursor: pointer;
+            }
+        }
+        
+        @media (min-width: 769px) {
+            .mobile-menu-btn {
+                display: none;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">
+                    <span class="logo-icon">☀️</span>
+                    <span>SolarScan AI</span>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="/analyse">Analyse Solar Panel</a></li>
+                </ul>
+                <button class="mobile-menu-btn">☰</button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h1>Revolutionizing Solar Panel Inspection</h1>
+            <p>Our AI-powered technology accurately classifies and detects defects in solar panels, improving efficiency and reducing maintenance costs.</p>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>About SolarScan AI</h2>
+                <p>We're on a mission to make renewable energy more efficient and accessible through cutting-edge artificial intelligence.</p>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="about-card-icon">🔍</div>
+                    <h3>Our Mission</h3>
+                    <p>To accelerate the world's transition to sustainable energy by making solar power more efficient and reliable through AI-powered inspection technology.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">💡</div>
+                    <h3>Our Vision</h3>
+                    <p>A world where renewable energy is the primary power source, made possible by intelligent technologies that maximize efficiency and minimize waste.</p>
+                </div>
+                <div class="about-card">
+                    <div class="about-card-icon">🌱</div>
+                    <h3>Our Values</h3>
+                    <p>Innovation, sustainability, accuracy, and accessibility guide everything we do as we work to create a cleaner energy future for all.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Section -->
+    <section class="technology-section">
+        <div class="container">
+            <div class="tech-container">
+                <div class="tech-image">
+                    <img src="/placeholder.svg?height=400&width=600" alt="AI Solar Panel Classification Technology">
+                </div>
+                <div class="tech-content">
+                    <h2>Our Technology</h2>
+                    <p>SolarScan AI uses advanced computer vision and machine learning algorithms to detect, classify, and predict defects in solar panels with unprecedented accuracy.</p>
+                    <p>Our proprietary neural network has been trained on millions of solar panel images, allowing it to identify issues that would be invisible to the human eye.</p>
+                    <div class="tech-features">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>99.7% Accuracy</h4>
+                                <p>Our AI classifier achieves industry-leading accuracy in defect detection.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Real-time Analysis</h4>
+                                <p>Get instant results with our high-performance computing infrastructure.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Predictive Maintenance</h4>
+                                <p>Identify potential issues before they cause system failures.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Meet Our Team</h2>
+                <p>Our diverse team of experts combines deep knowledge in artificial intelligence, renewable energy, and software engineering.</p>
+            </div>
+            <div class="team-grid">
+                <div class="team-member">
+                    <img src="/placeholder.svg?height=180&width=180" alt="Dr. Sarah Chen" class="team-photo">
+                    <h3>Dr. Sarah Chen</h3>
+                    <p>Founder & CEO</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn profile">in</a>
+                        <a href="#" aria-label="Twitter profile">𝕏</a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="/placeholder.svg?height=180&width=180" alt="Michael Rodriguez" class="team-photo">
+                    <h3>Michael Rodriguez</h3>
+                    <p>Chief Technology Officer</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn profile">in</a>
+                        <a href="#" aria-label="Twitter profile">𝕏</a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="/placeholder.svg?height=180&width=180" alt="Dr. Aisha Patel" class="team-photo">
+                    <h3>Dr. Aisha Patel</h3>
+                    <p>Lead AI Researcher</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn profile">in</a>
+                        <a href="#" aria-label="Twitter profile">𝕏</a>
+                    </div>
+                </div>
+                <div class="team-member">
+                    <img src="/placeholder.svg?height=180&width=180" alt="David Kim" class="team-photo">
+                    <h3>David Kim</h3>
+                    <p>Solar Energy Specialist</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn profile">in</a>
+                        <a href="#" aria-label="Twitter profile">𝕏</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+        <div class="container">
+            <h2>Ready to Optimize Your Solar Installation?</h2>
+            <p>Join hundreds of solar farms and installation companies already using SolarScan AI to improve efficiency and reduce maintenance costs.</p>
+            <a href="#" class="cta-button">Request a Demo</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>SolarScan AI</h3>
+                    <p>Revolutionizing solar panel inspection with artificial intelligence.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="#">About</a></li>
+                        <li><a href="#">Technology</a></li>
+                        <li><a href="#">Team</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Resources</h3>
+                    <ul>
+                        <li><a href="#">Blog</a></li>
+                        <li><a href="#">Case Studies</a></li>
+                        <li><a href="#">Documentation</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li>123 Solar Street</li>
+                        <li>San Francisco, CA 94105</li>
+                        <li>info@solarscanai.com</li>
+                        <li>(555) 123-4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 SolarScan AI. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu toggle
+        document.addEventListener('DOMContentLoaded', function() {
+            const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
+            const navLinks = document.querySelector('.nav-links');
+            
+            mobileMenuBtn.addEventListener('click', function() {
+                navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
+            });
+            
+            // Resize handler to reset menu state on window resize
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 768) {
+                    navLinks.style.display = 'flex';
+                } else {
+                    navLinks.style.display = 'none';
+                }
+            });
+            
+            // Animation for about cards on scroll
+            const aboutCards = document.querySelectorAll('.about-card');
+            
+            function checkScroll() {
+                aboutCards.forEach(card => {
+                    const cardTop = card.getBoundingClientRect().top;
+                    const windowHeight = window.innerHeight;
+                    
+                    if (cardTop < windowHeight * 0.8) {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }
+                });
+            }
+            
+            // Set initial state
+            aboutCards.forEach(card => {
+                card.style.opacity = '0';
+                card.style.transform = 'translateY(20px)';
+                card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+            });
+            
+            // Check on scroll and initial load
+            window.addEventListener('scroll', checkScroll);
+            checkScroll();
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>OTP</title>
+  <link rel="stylesheet" href="/static/assets/css/styles.css">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="form-container">
+      <!-- App Logo -->
+      <div class="logo">
+        <div class="logo-circle">
+          <i class="fas fa-shield-alt"></i>
+        </div>
+        <h1>SecureAuth</h1>
+      </div>
+      <!-- OTP Verification Form -->
+      <form id="otpForm" class="active-form">
+        <h2>OTP Verification</h2>
+        <p class="form-subtitle">Enter the verification code sent to your email</p>
+        
+        <div class="otp-container">
+          <input type="text" class="otp-input" maxlength="1" autofocus>
+          <input type="text" class="otp-input" maxlength="1">
+          <input type="text" class="otp-input" maxlength="1">
+          <input type="text" class="otp-input" maxlength="1">
+          <input type="text" class="otp-input" maxlength="1">
+          <input type="text" class="otp-input" maxlength="1">
+        </div>
+        <span class="error-message" id="otpError"></span>
+        
+        <div class="timer-container">
+          <p>Code expires in: <span id="timer">05:00</span></p>
+        </div>
+        
+        <button type="submit" class="primary-button">Verify</button>
+        
+        <p class="resend-link">Didn't receive the code? <a href="/auth/forgotpassword" id="resendOtpLink">Resend OTP</a></p>
+        <p class="signup-link"><a href="/auth/signup" id="backToLoginFromOtp"><i class="fas fa-arrow-left"></i> Back to login</a></p>
+      </form>
+    </div>
+  </div>
+
+  <script src="/static/assets/js/script.js"></script>
+</body>
+</html>

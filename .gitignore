@@ -1,0 +1,7 @@
+model/
+*.h5
+__pycache__/
+*.pyc
+.env
+app/.env
+# Ensure static/ is NOT listed
