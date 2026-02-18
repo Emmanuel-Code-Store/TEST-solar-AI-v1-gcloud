@@ -1,685 +1,157 @@
-2025-04-21 10:28:28,995 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-ai/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-21 10:28:28,996 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-ai/app
-2025-04-21 10:28:28,997 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-21 10:28:28,998 - __main__ - DEBUG - Including auth router
-2025-04-21 10:28:29,002 - __main__ - DEBUG - Including user router
-2025-04-21 10:28:29,003 - __main__ - DEBUG - Including analysis router
-2025-04-21 10:28:29,051 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-21 10:28:29,135 - __main__ - INFO - Starting application...
-2025-04-21 10:28:35,113 - __main__ - INFO - Database initialized
-2025-04-21 10:28:35,113 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-21 10:28:35,114 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-21 10:28:35,114 - __main__ - INFO - Loading model...
-2025-04-21 10:28:35,126 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-21 10:28:37,959 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-21 10:28:37,960 - __main__ - INFO - Model loaded successfully
-2025-04-21 10:29:47,916 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+2026-02-18 11:23:00,089 - __main__ - INFO - Shutting down...
+2026-02-18 11:23:10,251 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:23:10,252 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:23:10,252 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:23:10,254 - __main__ - DEBUG - Including auth router
+2026-02-18 11:23:10,262 - __main__ - DEBUG - Including user router
+2026-02-18 11:23:10,264 - __main__ - DEBUG - Including analysis router
+2026-02-18 11:23:10,301 - asyncio - DEBUG - Using selector: EpollSelector
+2026-02-18 11:23:10,358 - __main__ - INFO - Starting application...
+2026-02-18 11:23:17,156 - __main__ - INFO - Database initialized
+2026-02-18 11:23:17,156 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:23:17,156 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
+2026-02-18 11:23:17,156 - __main__ - INFO - Loading model...
+2026-02-18 11:23:17,162 - h5py._conv - DEBUG - Creating converter from 3 to 5
+2026-02-18 11:23:18,936 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:23:18,936 - __main__ - INFO - Model loaded successfully
+2026-02-18 11:25:49,327 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
 Traceback (most recent call last):
   File "/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
     version = _bcrypt.__about__.__version__
 AttributeError: module 'bcrypt' has no attribute '__about__'
-2025-04-21 10:29:47,920 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
-2025-04-21 10:29:47,921 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
-2025-04-21 10:46:35,849 - __main__ - INFO - Shutting down...
-2025-04-21 10:46:46,140 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-ai/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-21 10:46:46,141 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-ai/app
-2025-04-21 10:46:46,142 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-21 10:46:46,143 - __main__ - DEBUG - Including auth router
-2025-04-21 10:46:46,148 - __main__ - DEBUG - Including user router
-2025-04-21 10:46:46,149 - __main__ - DEBUG - Including analysis router
-2025-04-21 10:46:46,188 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-21 10:46:46,306 - __main__ - INFO - Starting application...
-2025-04-21 10:46:52,867 - __main__ - INFO - Database initialized
-2025-04-21 10:46:52,867 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-21 10:46:52,868 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-21 10:46:52,869 - __main__ - INFO - Loading model...
-2025-04-21 10:46:52,878 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-21 10:46:55,231 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-21 10:46:55,231 - __main__ - INFO - Model loaded successfully
-2025-04-21 10:53:14,577 - __main__ - INFO - Shutting down...
-2025-04-21 10:54:08,512 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-ai/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-21 10:54:08,513 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-ai/app
-2025-04-21 10:54:08,513 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-21 10:54:08,514 - __main__ - DEBUG - Including auth router
-2025-04-21 10:54:08,520 - __main__ - DEBUG - Including user router
-2025-04-21 10:54:08,521 - __main__ - DEBUG - Including analysis router
-2025-04-21 10:54:08,566 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-21 10:54:08,622 - __main__ - INFO - Starting application...
-2025-04-21 10:54:15,732 - __main__ - INFO - Database initialized
-2025-04-21 10:54:15,732 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-21 10:54:15,732 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-21 10:54:15,732 - __main__ - INFO - Loading model...
-2025-04-21 10:54:15,734 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-21 10:54:17,847 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-21 10:54:17,847 - __main__ - INFO - Model loaded successfully
-2025-04-21 10:57:41,288 - __main__ - INFO - Shutting down...
-2025-04-21 15:54:07,516 - __main__ - DEBUG - Python path: ['/home/emmycode/Downloads/PROJ-solar-ai', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-21 15:54:07,518 - __main__ - INFO - Current working directory: /home/emmycode/Downloads/PROJ-solar-ai
-2025-04-21 15:54:07,518 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-21 15:54:07,520 - __main__ - DEBUG - Including auth router
-2025-04-21 15:54:07,527 - __main__ - DEBUG - Including user router
-2025-04-21 15:54:07,528 - __main__ - DEBUG - Including analysis router
-2025-04-21 15:54:07,620 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-21 15:54:07,690 - __main__ - INFO - Starting application...
-2025-04-21 15:54:13,464 - __main__ - INFO - Database initialized
-2025-04-21 15:54:13,465 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-21 15:54:13,465 - __main__ - INFO - Model not found at model/DEV-solar_panel_model-v2.h5. Downloading from Google Drive...
-2025-04-21 15:54:13,466 - utils.model_loader - INFO - Attempt 1/3: Downloading model from https://drive.google.com/uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download to model/DEV-solar_panel_model-v2.h5
-2025-04-21 15:54:13,478 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): drive.google.com:443
-2025-04-21 15:54:16,230 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download HTTP/1.1" 200 None
-2025-04-21 15:54:16,805 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download&confirm=t&uuid=c4e83e18-c05e-4230-b5b9-429faa48d0a6 HTTP/1.1" 303 0
-2025-04-21 15:54:16,813 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): doc-04-as-docs.googleusercontent.com:443
-2025-04-21 15:54:19,338 - urllib3.connectionpool - DEBUG - https://doc-04-as-docs.googleusercontent.com:443 "GET /docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/rqruc27raem4epssen0p3l4bse75u0dd/1745247225000/17417138775038028972/*/1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3?e=download&uuid=c4e83e18-c05e-4230-b5b9-429faa48d0a6 HTTP/1.1" 200 178854752
-2025-04-21 15:54:37,662 - utils.model_loader - INFO - Model downloaded successfully: model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-21 15:54:37,662 - __main__ - INFO - Loading model...
-2025-04-21 15:54:37,668 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-21 15:54:39,578 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-21 15:54:39,579 - __main__ - INFO - Model loaded successfully
-2025-04-21 15:55:15,419 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Downloads/PROJ-solar-ai/static/index.html
-2025-04-21 15:55:15,420 - __main__ - INFO - Serving file: /home/emmycode/Downloads/PROJ-solar-ai/static/index.html
-2025-04-21 15:55:21,920 - __main__ - INFO - Shutting down...
-2025-04-21 18:34:48,283 - __main__ - DEBUG - Python path: ['/home/emmycode/Downloads/PROJ-solar-ai/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-21 18:34:48,285 - __main__ - INFO - Current working directory: /home/emmycode/Downloads/PROJ-solar-ai/app
-2025-04-21 18:34:48,286 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-21 18:34:48,289 - __main__ - DEBUG - Including auth router
-2025-04-21 18:34:48,299 - __main__ - DEBUG - Including user router
-2025-04-21 18:34:48,300 - __main__ - DEBUG - Including analysis router
-2025-04-21 18:34:48,340 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-21 18:34:48,392 - __main__ - INFO - Starting application...
-2025-04-21 18:34:53,751 - __main__ - INFO - Database initialized
-2025-04-21 18:34:53,752 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-21 18:34:53,752 - __main__ - INFO - Model not found at model/DEV-solar_panel_model-v2.h5. Downloading from Google Drive...
-2025-04-21 18:34:53,753 - utils.model_loader - INFO - Attempt 1/3: Downloading model from https://drive.google.com/uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download to model/DEV-solar_panel_model-v2.h5
-2025-04-21 18:34:53,765 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): drive.google.com:443
-2025-04-21 18:34:56,312 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download HTTP/1.1" 200 None
-2025-04-21 18:34:56,807 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download&confirm=t&uuid=a78b151e-07b4-4cd3-aa34-8f84ca3af062 HTTP/1.1" 303 0
-2025-04-21 18:34:56,812 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): doc-04-as-docs.googleusercontent.com:443
-2025-04-21 18:34:59,773 - urllib3.connectionpool - DEBUG - https://doc-04-as-docs.googleusercontent.com:443 "GET /docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/u980lae1ds5rjdf04nd1olmcvlfeet85/1745256825000/17417138775038028972/*/1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3?e=download&uuid=a78b151e-07b4-4cd3-aa34-8f84ca3af062 HTTP/1.1" 200 178854752
-2025-04-21 18:35:28,863 - utils.model_loader - INFO - Model downloaded successfully: model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-21 18:35:28,864 - __main__ - INFO - Loading model...
-2025-04-21 18:35:28,872 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-21 18:35:30,870 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-21 18:35:30,870 - __main__ - INFO - Model loaded successfully
-2025-04-21 18:35:51,862 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Downloads/PROJ-solar-ai/app/static/index.html
-2025-04-21 18:35:51,863 - __main__ - INFO - Serving file: /home/emmycode/Downloads/PROJ-solar-ai/app/static/index.html
-2025-04-21 18:36:29,200 - __main__ - INFO - Shutting down...
-2025-04-22 04:02:11,793 - __main__ - DEBUG - Python path: ['/home/emmycode/Downloads/PROJ-solar-ai-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-22 04:02:11,795 - __main__ - INFO - Current working directory: /home/emmycode/Downloads/PROJ-solar-ai-local/app
-2025-04-22 04:02:11,795 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-22 04:02:11,797 - __main__ - DEBUG - Including auth router
-2025-04-22 04:02:11,802 - __main__ - DEBUG - Including user router
-2025-04-22 04:02:11,802 - __main__ - DEBUG - Including analysis router
-2025-04-22 04:02:11,840 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-22 04:02:11,892 - __main__ - INFO - Starting application...
-2025-04-22 04:02:18,715 - __main__ - INFO - Database initialized
-2025-04-22 04:02:18,716 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-22 04:02:18,717 - __main__ - INFO - Model not found at model/DEV-solar_panel_model-v2.h5. Downloading from Google Drive...
-2025-04-22 04:02:18,718 - utils.model_loader - INFO - Attempt 1/3: Downloading model from https://drive.google.com/uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download to model/DEV-solar_panel_model-v2.h5
-2025-04-22 04:02:18,732 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): drive.google.com:443
-2025-04-22 04:02:21,837 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download HTTP/1.1" 200 None
-2025-04-22 04:02:22,403 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download&confirm=t&uuid=94b28644-a1b4-447e-a0a9-c81177669d8c HTTP/1.1" 303 0
-2025-04-22 04:02:22,412 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): doc-04-as-docs.googleusercontent.com:443
-2025-04-22 04:02:25,169 - urllib3.connectionpool - DEBUG - https://doc-04-as-docs.googleusercontent.com:443 "GET /docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/o2tmj8429uuod5uanjn5uvuqetnf9n2q/1745290875000/17417138775038028972/*/1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3?e=download&uuid=94b28644-a1b4-447e-a0a9-c81177669d8c HTTP/1.1" 200 178854752
-2025-04-22 04:02:42,587 - utils.model_loader - INFO - Model downloaded successfully: model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-22 04:02:42,588 - __main__ - INFO - Loading model...
-2025-04-22 04:02:42,596 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-22 04:02:44,666 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-22 04:02:44,666 - __main__ - INFO - Model loaded successfully
-2025-04-22 04:03:43,095 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Downloads/PROJ-solar-ai-local/app/static/index.html
-2025-04-22 04:03:43,096 - __main__ - INFO - Serving file: /home/emmycode/Downloads/PROJ-solar-ai-local/app/static/index.html
-2025-04-22 04:03:48,492 - __main__ - INFO - Shutting down...
-2025-04-23 18:41:51,147 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-ai-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-23 18:41:51,149 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-ai-local/app
-2025-04-23 18:41:51,149 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-23 18:41:51,151 - __main__ - DEBUG - Including auth router
-2025-04-23 18:41:51,159 - __main__ - DEBUG - Including user router
-2025-04-23 18:41:51,160 - __main__ - DEBUG - Including analysis router
-2025-04-23 18:41:51,198 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-23 18:41:51,253 - __main__ - INFO - Starting application...
-2025-04-23 18:41:58,800 - __main__ - INFO - Database initialized
-2025-04-23 18:41:58,801 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-23 18:41:58,804 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-23 18:41:58,805 - __main__ - INFO - Loading model...
-2025-04-23 18:41:58,812 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-23 18:42:00,642 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-23 18:42:00,642 - __main__ - INFO - Model loaded successfully
-2025-04-23 18:42:11,388 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Documents/doneTable/PROJ-solar-ai-local/app/static/index.html
-2025-04-23 18:42:11,389 - __main__ - INFO - Serving file: /home/emmycode/Documents/doneTable/PROJ-solar-ai-local/app/static/index.html
-2025-04-23 18:43:52,739 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+2026-02-18 11:25:49,335 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
+2026-02-18 11:25:49,335 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
+2026-02-18 11:34:12,346 - __main__ - INFO - Shutting down...
+2026-02-18 11:34:28,218 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:34:28,219 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:34:28,219 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:34:28,221 - __main__ - DEBUG - Including auth router
+2026-02-18 11:34:28,227 - __main__ - DEBUG - Including user router
+2026-02-18 11:34:28,228 - __main__ - DEBUG - Including analysis router
+2026-02-18 11:34:28,263 - asyncio - DEBUG - Using selector: EpollSelector
+2026-02-18 11:34:28,317 - __main__ - INFO - Starting application...
+2026-02-18 11:34:47,899 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:34:47,901 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:34:47,901 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:34:47,903 - __main__ - DEBUG - Including auth router
+2026-02-18 11:34:47,908 - __main__ - DEBUG - Including user router
+2026-02-18 11:34:47,908 - __main__ - DEBUG - Including analysis router
+2026-02-18 11:34:47,934 - asyncio - DEBUG - Using selector: EpollSelector
+2026-02-18 11:34:47,974 - __main__ - INFO - Starting application...
+2026-02-18 11:34:53,922 - __main__ - INFO - Database initialized
+2026-02-18 11:34:53,922 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:34:53,922 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
+2026-02-18 11:34:53,923 - __main__ - INFO - Loading model...
+2026-02-18 11:34:53,931 - h5py._conv - DEBUG - Creating converter from 3 to 5
+2026-02-18 11:34:55,704 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:34:55,705 - __main__ - INFO - Model loaded successfully
+2026-02-18 11:38:32,583 - __main__ - INFO - Shutting down...
+2026-02-18 11:38:41,125 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:38:41,126 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:38:41,126 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:38:41,128 - __main__ - DEBUG - Including auth router
+2026-02-18 11:38:41,133 - __main__ - DEBUG - Including user router
+2026-02-18 11:38:41,134 - __main__ - DEBUG - Including analysis router
+2026-02-18 11:38:41,162 - asyncio - DEBUG - Using selector: EpollSelector
+2026-02-18 11:38:41,204 - __main__ - INFO - Starting application...
+2026-02-18 11:38:46,503 - __main__ - INFO - Database initialized
+2026-02-18 11:38:46,503 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:38:46,504 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
+2026-02-18 11:38:46,504 - __main__ - INFO - Loading model...
+2026-02-18 11:38:46,511 - h5py._conv - DEBUG - Creating converter from 3 to 5
+2026-02-18 11:38:48,144 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:38:48,144 - __main__ - INFO - Model loaded successfully
+2026-02-18 11:39:03,486 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
 Traceback (most recent call last):
   File "/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
     version = _bcrypt.__about__.__version__
 AttributeError: module 'bcrypt' has no attribute '__about__'
-2025-04-23 18:43:52,742 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
-2025-04-23 18:43:52,743 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
-2025-04-23 18:44:44,405 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-23 18:44:44,406 - python_multipart.multipart - DEBUG - Calling on_header_field with data[57:76]
-2025-04-23 18:44:44,406 - python_multipart.multipart - DEBUG - Calling on_header_value with data[78:131]
-2025-04-23 18:44:44,406 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-23 18:44:44,407 - python_multipart.multipart - DEBUG - Calling on_header_field with data[133:145]
-2025-04-23 18:44:44,407 - python_multipart.multipart - DEBUG - Calling on_header_value with data[147:156]
-2025-04-23 18:44:44,407 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-23 18:44:44,407 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-23 18:44:44,408 - python_multipart.multipart - DEBUG - Calling on_part_data with data[160:134998]
-2025-04-23 18:44:44,408 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-23 18:44:44,409 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-23 18:44:44,962 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-23 18:44:44,981 - PIL.PngImagePlugin - DEBUG - STREAM b'IHDR' 16 13
-2025-04-23 18:44:44,982 - PIL.PngImagePlugin - DEBUG - STREAM b'IDAT' 41 8192
-2025-04-23 18:44:45,003 - services.classification - DEBUG - Performing model inference
-2025-04-23 18:44:47,869 - services.classification - DEBUG - Generating classification data
-2025-04-23 18:44:48,426 - main - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-ai-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-23 18:44:48,427 - main - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-ai-local/app
-2025-04-23 18:44:48,427 - main - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-23 18:44:48,429 - main - DEBUG - Including auth router
-2025-04-23 18:44:48,452 - main - DEBUG - Including user router
-2025-04-23 18:44:48,455 - main - DEBUG - Including analysis router
-2025-04-23 18:48:20,392 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-23 18:48:20,393 - python_multipart.multipart - DEBUG - Calling on_header_field with data[57:76]
-2025-04-23 18:48:20,393 - python_multipart.multipart - DEBUG - Calling on_header_value with data[78:131]
-2025-04-23 18:48:20,394 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-23 18:48:20,394 - python_multipart.multipart - DEBUG - Calling on_header_field with data[133:145]
-2025-04-23 18:48:20,394 - python_multipart.multipart - DEBUG - Calling on_header_value with data[147:156]
-2025-04-23 18:48:20,394 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-23 18:48:20,394 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-23 18:48:20,394 - python_multipart.multipart - DEBUG - Calling on_part_data with data[160:32061]
-2025-04-23 18:48:20,396 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:146360]
-2025-04-23 18:48:20,397 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-23 18:48:20,397 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-23 18:48:21,098 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-23 18:48:21,099 - PIL.PngImagePlugin - DEBUG - STREAM b'IHDR' 16 13
-2025-04-23 18:48:21,099 - PIL.PngImagePlugin - DEBUG - STREAM b'IDAT' 41 8192
-2025-04-23 18:48:21,108 - services.classification - DEBUG - Performing model inference
-2025-04-23 18:48:21,370 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:07:34,140 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-27 13:07:34,142 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-04-27 13:07:34,143 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-27 13:07:34,147 - __main__ - DEBUG - Including auth router
-2025-04-27 13:07:34,154 - __main__ - DEBUG - Including user router
-2025-04-27 13:07:34,155 - __main__ - DEBUG - Including analysis router
-2025-04-27 13:07:34,377 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-27 13:07:34,829 - __main__ - INFO - Starting application...
-2025-04-27 13:07:41,424 - __main__ - INFO - Database initialized
-2025-04-27 13:07:41,424 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-27 13:07:41,427 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-27 13:07:41,428 - __main__ - INFO - Loading model...
-2025-04-27 13:07:41,432 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-27 13:07:45,674 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-27 13:07:45,674 - __main__ - INFO - Model loaded successfully
-2025-04-27 13:07:45,676 - __main__ - INFO - Shutting down...
-2025-04-27 13:08:08,553 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-27 13:08:08,555 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-04-27 13:08:08,556 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-27 13:08:08,558 - __main__ - DEBUG - Including auth router
-2025-04-27 13:08:08,564 - __main__ - DEBUG - Including user router
-2025-04-27 13:08:08,566 - __main__ - DEBUG - Including analysis router
-2025-04-27 13:08:08,595 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-27 13:08:08,637 - __main__ - INFO - Starting application...
-2025-04-27 13:08:14,544 - __main__ - INFO - Database initialized
-2025-04-27 13:08:14,544 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-27 13:08:14,544 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-27 13:08:14,544 - __main__ - INFO - Loading model...
-2025-04-27 13:08:14,547 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-27 13:08:16,194 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-27 13:08:16,195 - __main__ - INFO - Model loaded successfully
-2025-04-27 13:08:26,271 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-04-27 13:08:26,271 - __main__ - INFO - Serving file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-04-27 13:10:01,968 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+2026-02-18 11:39:03,496 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
+2026-02-18 11:39:03,498 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
+2026-02-18 11:39:49,210 - __main__ - INFO - Shutting down...
+2026-02-18 11:40:14,742 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:40:14,743 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:40:14,743 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:40:14,745 - __main__ - DEBUG - Including auth router
+2026-02-18 11:40:14,750 - __main__ - DEBUG - Including user router
+2026-02-18 11:40:14,751 - __main__ - DEBUG - Including analysis router
+2026-02-18 11:40:14,779 - asyncio - DEBUG - Using selector: EpollSelector
+2026-02-18 11:40:14,820 - __main__ - INFO - Starting application...
+2026-02-18 11:40:19,366 - __main__ - INFO - Database initialized
+2026-02-18 11:40:19,366 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:40:19,367 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
+2026-02-18 11:40:19,368 - __main__ - INFO - Loading model...
+2026-02-18 11:40:19,374 - h5py._conv - DEBUG - Creating converter from 3 to 5
+2026-02-18 11:40:20,990 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:40:20,990 - __main__ - INFO - Model loaded successfully
+2026-02-18 11:40:56,117 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
 Traceback (most recent call last):
   File "/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
     version = _bcrypt.__about__.__version__
 AttributeError: module 'bcrypt' has no attribute '__about__'
-2025-04-27 13:10:01,973 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
-2025-04-27 13:10:01,973 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
-2025-04-27 13:10:15,736 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 13:10:15,736 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 13:10:15,737 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:116]
-2025-04-27 13:10:15,737 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:10:15,738 - python_multipart.multipart - DEBUG - Calling on_header_field with data[118:130]
-2025-04-27 13:10:15,739 - python_multipart.multipart - DEBUG - Calling on_header_value with data[132:141]
-2025-04-27 13:10:15,739 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:10:15,740 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 13:10:15,740 - python_multipart.multipart - DEBUG - Calling on_part_data with data[145:16384]
-2025-04-27 13:10:15,741 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:140248]
-2025-04-27 13:10:15,741 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 13:10:15,741 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 13:10:16,418 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-27 13:10:16,444 - PIL.PngImagePlugin - DEBUG - STREAM b'IHDR' 16 13
-2025-04-27 13:10:16,444 - PIL.PngImagePlugin - DEBUG - STREAM b'sRGB' 41 1
-2025-04-27 13:10:16,445 - PIL.PngImagePlugin - DEBUG - STREAM b'IDAT' 54 8192
-2025-04-27 13:10:16,465 - services.classification - DEBUG - Performing model inference
-2025-04-27 13:10:19,690 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:10:20,262 - main - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-27 13:10:20,263 - main - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-04-27 13:10:20,264 - main - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-27 13:10:20,266 - main - DEBUG - Including auth router
-2025-04-27 13:10:20,281 - main - DEBUG - Including user router
-2025-04-27 13:10:20,287 - main - DEBUG - Including analysis router
-2025-04-27 13:12:42,776 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 13:12:42,777 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 13:12:42,779 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:174]
-2025-04-27 13:12:42,780 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:12:42,780 - python_multipart.multipart - DEBUG - Calling on_header_field with data[176:188]
-2025-04-27 13:12:42,781 - python_multipart.multipart - DEBUG - Calling on_header_value with data[190:200]
-2025-04-27 13:12:42,781 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:12:42,782 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 13:12:42,782 - python_multipart.multipart - DEBUG - Calling on_part_data with data[204:131072]
-2025-04-27 13:12:42,785 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:212992]
-2025-04-27 13:12:42,787 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:147456]
-2025-04-27 13:12:42,789 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:19103]
-2025-04-27 13:12:42,789 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 13:12:42,790 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 13:12:43,525 - routes.analysis - DEBUG - Received file: Don’t+Let+Dirty+Solar+Panels+Decrease+Your+Home’s+Energy+Efficiency.jpeg, size: 510419, content_type: image/jpeg
-2025-04-27 13:12:43,525 - routes.analysis - DEBUG - Starting image classification
-2025-04-27 13:12:43,525 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-27 13:12:43,576 - services.classification - DEBUG - Performing model inference
-2025-04-27 13:12:43,882 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:12:43,883 - routes.analysis - DEBUG - Classification complete: Clean, confidence: 0.48730865120887756, time: 357ms
-2025-04-27 13:12:43,883 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-04-27 13:12:44,774 - routes.analysis - DEBUG - Database entry saved
-2025-04-27 13:13:00,473 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 13:13:00,473 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 13:13:00,474 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:174]
-2025-04-27 13:13:00,474 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:13:00,474 - python_multipart.multipart - DEBUG - Calling on_header_field with data[176:188]
-2025-04-27 13:13:00,475 - python_multipart.multipart - DEBUG - Calling on_header_value with data[190:200]
-2025-04-27 13:13:00,475 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:13:00,475 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 13:13:00,476 - python_multipart.multipart - DEBUG - Calling on_part_data with data[204:16384]
-2025-04-27 13:13:00,479 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:13:00,483 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:232095]
-2025-04-27 13:13:00,483 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 13:13:00,483 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 13:13:00,931 - routes.analysis - DEBUG - Received file: Don’t+Let+Dirty+Solar+Panels+Decrease+Your+Home’s+Energy+Efficiency.jpeg, size: 510419, content_type: image/jpeg
-2025-04-27 13:13:00,932 - routes.analysis - DEBUG - Starting image classification
-2025-04-27 13:13:00,933 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-27 13:13:00,974 - services.classification - DEBUG - Performing model inference
-2025-04-27 13:13:01,167 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:13:01,167 - routes.analysis - DEBUG - Classification complete: Clean, confidence: 0.48730865120887756, time: 235ms
-2025-04-27 13:13:01,167 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-04-27 13:13:01,740 - routes.analysis - DEBUG - Database entry saved
-2025-04-27 13:16:30,373 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 13:16:30,373 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 13:16:30,374 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:111]
-2025-04-27 13:16:30,376 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:16:30,376 - python_multipart.multipart - DEBUG - Calling on_header_field with data[113:125]
-2025-04-27 13:16:30,376 - python_multipart.multipart - DEBUG - Calling on_header_value with data[127:137]
-2025-04-27 13:16:30,378 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:16:30,379 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 13:16:30,379 - python_multipart.multipart - DEBUG - Calling on_part_data with data[141:38974]
-2025-04-27 13:16:30,380 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 13:16:30,380 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 13:16:30,837 - routes.analysis - DEBUG - Received file: Snow (52).jpg, size: 38833, content_type: image/jpeg
-2025-04-27 13:16:30,838 - routes.analysis - DEBUG - Starting image classification
-2025-04-27 13:16:30,838 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-27 13:16:30,848 - services.classification - DEBUG - Performing model inference
-2025-04-27 13:16:31,128 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:16:31,129 - routes.analysis - DEBUG - Classification complete: Dirty, confidence: 0.635371208190918, time: 291ms
-2025-04-27 13:16:31,129 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-04-27 13:16:31,656 - routes.analysis - DEBUG - Database entry saved
-2025-04-27 13:16:51,971 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 13:16:51,971 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 13:16:51,972 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:111]
-2025-04-27 13:16:51,972 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:16:51,973 - python_multipart.multipart - DEBUG - Calling on_header_field with data[113:125]
-2025-04-27 13:16:51,973 - python_multipart.multipart - DEBUG - Calling on_header_value with data[127:137]
-2025-04-27 13:16:51,973 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:16:51,973 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 13:16:51,974 - python_multipart.multipart - DEBUG - Calling on_part_data with data[141:16384]
-2025-04-27 13:16:51,975 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,978 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,980 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,981 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,984 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,986 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,989 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,993 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,995 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,996 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,998 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:51,999 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:52,001 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:16:52,002 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:3113]
-2025-04-27 13:16:52,002 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 13:16:52,002 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 13:16:52,727 - routes.analysis - DEBUG - Received file: Dust (83).jpg, size: 3427228, content_type: image/jpeg
-2025-04-27 13:16:52,733 - routes.analysis - DEBUG - Starting image classification
-2025-04-27 13:16:52,733 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-27 13:16:52,742 - PIL.TiffImagePlugin - DEBUG - tag: Make (271) - type: string (2) Tag Location: 22 - Data Location: 2242 - value: b'Panasonic\x00'
-2025-04-27 13:16:52,742 - PIL.TiffImagePlugin - DEBUG - tag: Model (272) - type: string (2) Tag Location: 34 - Data Location: 2252 - value: b'DMC-FZ28\x00'
-2025-04-27 13:16:52,742 - PIL.TiffImagePlugin - DEBUG - tag: Orientation (274) - type: short (3) - value: b'\x00\x01'
-2025-04-27 13:16:52,742 - PIL.TiffImagePlugin - DEBUG - tag: XResolution (282) - type: rational (5) Tag Location: 58 - Data Location: 2262 - value: b'\x00\x00\x00\xb4\x00\x00\x00\x01'
-2025-04-27 13:16:52,742 - PIL.TiffImagePlugin - DEBUG - tag: YResolution (283) - type: rational (5) Tag Location: 70 - Data Location: 2270 - value: b'\x00\x00\x00\xb4\x00\x00\x00\x01'
-2025-04-27 13:16:52,742 - PIL.TiffImagePlugin - DEBUG - tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x02'
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: Software (305) - type: string (2) Tag Location: 94 - Data Location: 2278 - value: b'Ver.1.0  \x00'
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: DateTime (306) - type: string (2) Tag Location: 106 - Data Location: 2288 - value: b'2012:01:10 05:05:10\x00'
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: YCbCrPositioning (531) - type: short (3) - value: b'\x00\x02'
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\t\x04'
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: unknown (50341) - type: undefined (7) Tag Location: 142 - Data Location: 14020 - value: <table: 208 bytes>
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: unknown (50898) - type: undefined (7) Tag Location: 154 - Data Location: 14228 - value: <table: 64 bytes>
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: unknown (50899) - type: undefined (7) Tag Location: 166 - Data Location: 14292 - value: <table: 128 bytes>
-2025-04-27 13:16:52,743 - PIL.TiffImagePlugin - DEBUG - tag: unknown (59932) - type: undefined (7) Tag Location: 178 - Data Location: 182 - value: <table: 2060 bytes>
-2025-04-27 13:16:52,905 - services.classification - DEBUG - Performing model inference
-2025-04-27 13:16:53,088 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:16:53,088 - routes.analysis - DEBUG - Classification complete: Electrical-Damage, confidence: 0.537491500377655, time: 361ms
-2025-04-27 13:16:53,088 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-04-27 13:16:53,727 - routes.analysis - DEBUG - Database entry saved
-2025-04-27 13:17:05,136 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 13:17:05,137 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 13:17:05,138 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:130]
-2025-04-27 13:17:05,138 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:17:05,139 - python_multipart.multipart - DEBUG - Calling on_header_field with data[132:144]
-2025-04-27 13:17:05,140 - python_multipart.multipart - DEBUG - Calling on_header_value with data[146:156]
-2025-04-27 13:17:05,140 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:17:05,141 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 13:17:05,142 - python_multipart.multipart - DEBUG - Calling on_part_data with data[160:121446]
-2025-04-27 13:17:05,143 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 13:17:05,144 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 13:17:05,759 - routes.analysis - DEBUG - Received file: AdobeStock_481635221-scaled.jpeg, size: 121286, content_type: image/jpeg
-2025-04-27 13:17:05,759 - routes.analysis - DEBUG - Starting image classification
-2025-04-27 13:17:05,760 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-27 13:17:05,824 - services.classification - DEBUG - Performing model inference
-2025-04-27 13:17:06,015 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:17:06,015 - routes.analysis - DEBUG - Classification complete: Clean, confidence: 0.6398776769638062, time: 256ms
-2025-04-27 13:17:06,015 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-04-27 13:17:06,612 - routes.analysis - DEBUG - Database entry saved
-2025-04-27 13:20:38,722 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 13:20:38,722 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 13:20:38,723 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:112]
-2025-04-27 13:20:38,723 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:20:38,725 - python_multipart.multipart - DEBUG - Calling on_header_field with data[114:126]
-2025-04-27 13:20:38,725 - python_multipart.multipart - DEBUG - Calling on_header_value with data[128:138]
-2025-04-27 13:20:38,725 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 13:20:38,726 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 13:20:38,726 - python_multipart.multipart - DEBUG - Calling on_part_data with data[142:262144]
-2025-04-27 13:20:38,728 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:20:38,730 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:20:38,733 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:262144]
-2025-04-27 13:20:38,735 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:208152]
-2025-04-27 13:20:38,735 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 13:20:38,735 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 13:20:39,161 - routes.analysis - DEBUG - Received file: Bird (104).jpg, size: 1256586, content_type: image/jpeg
-2025-04-27 13:20:39,164 - routes.analysis - DEBUG - Starting image classification
-2025-04-27 13:20:39,164 - services.classification - DEBUG - Loading and preprocessing image
-2025-04-27 13:20:39,165 - PIL.TiffImagePlugin - DEBUG - tag: Make (271) - type: string (2) Tag Location: 22 - Data Location: 134 - value: b'Apple\x00'
-2025-04-27 13:20:39,166 - PIL.TiffImagePlugin - DEBUG - tag: Model (272) - type: string (2) Tag Location: 34 - Data Location: 140 - value: b'iPhone 11\x00'
-2025-04-27 13:20:39,166 - PIL.TiffImagePlugin - DEBUG - tag: Orientation (274) - type: short (3) - value: b'\x00\x06'
-2025-04-27 13:20:39,167 - PIL.TiffImagePlugin - DEBUG - tag: XResolution (282) - type: rational (5) Tag Location: 58 - Data Location: 150 - value: b'\x00\x00\x00H\x00\x00\x00\x01'
-2025-04-27 13:20:39,167 - PIL.TiffImagePlugin - DEBUG - tag: YResolution (283) - type: rational (5) Tag Location: 70 - Data Location: 158 - value: b'\x00\x00\x00H\x00\x00\x00\x01'
-2025-04-27 13:20:39,167 - PIL.TiffImagePlugin - DEBUG - tag: ResolutionUnit (296) - type: short (3) - value: b'\x00\x02'
-2025-04-27 13:20:39,168 - PIL.TiffImagePlugin - DEBUG - tag: Software (305) - type: string (2) Tag Location: 94 - Data Location: 166 - value: b'13.3.1\x00'
-2025-04-27 13:20:39,168 - PIL.TiffImagePlugin - DEBUG - tag: DateTime (306) - type: string (2) Tag Location: 106 - Data Location: 174 - value: b'2020:11:17 09:36:14\x00'
-2025-04-27 13:20:39,168 - PIL.TiffImagePlugin - DEBUG - tag: ExifIFD (34665) - type: long (4) - value: b'\x00\x00\x00\xc2'
-2025-04-27 13:20:39,168 - PIL.TiffImagePlugin - DEBUG - tag: GPSInfoIFD (34853) - type: long (4) - value: b'\x00\x00\x07\xd4'
-2025-04-27 13:20:39,269 - services.classification - DEBUG - Performing model inference
-2025-04-27 13:20:39,454 - services.classification - DEBUG - Generating classification data
-2025-04-27 13:20:39,454 - routes.analysis - DEBUG - Classification complete: Bird-drop, confidence: 0.5238925218582153, time: 293ms
-2025-04-27 13:20:39,455 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-04-27 13:20:39,995 - routes.analysis - DEBUG - Database entry saved
-2025-04-27 14:06:58,283 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-04-27 14:06:58,286 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-04-27 14:06:58,287 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:111]
-2025-04-27 14:06:58,287 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 14:06:58,287 - python_multipart.multipart - DEBUG - Calling on_header_field with data[113:125]
-2025-04-27 14:06:58,287 - python_multipart.multipart - DEBUG - Calling on_header_value with data[127:137]
-2025-04-27 14:06:58,287 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-04-27 14:06:58,287 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-04-27 14:06:58,288 - python_multipart.multipart - DEBUG - Calling on_part_data with data[141:16384]
-2025-04-27 14:06:58,288 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:22590]
-2025-04-27 14:06:58,288 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-04-27 14:06:58,288 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-04-27 14:25:04,369 - __main__ - INFO - Shutting down...
-2025-04-30 11:36:46,603 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-04-30 11:36:46,604 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-04-30 11:36:46,605 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-04-30 11:36:46,607 - __main__ - DEBUG - Including auth router
-2025-04-30 11:36:46,613 - __main__ - DEBUG - Including user router
-2025-04-30 11:36:46,613 - __main__ - DEBUG - Including analysis router
-2025-04-30 11:36:46,649 - asyncio - DEBUG - Using selector: EpollSelector
-2025-04-30 11:36:46,702 - __main__ - INFO - Starting application...
-2025-04-30 11:37:05,348 - __main__ - INFO - Database initialized
-2025-04-30 11:37:05,348 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-04-30 11:37:05,351 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-04-30 11:37:05,352 - __main__ - INFO - Loading model...
-2025-04-30 11:37:05,358 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-04-30 11:37:07,880 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-04-30 11:37:07,880 - __main__ - INFO - Model loaded successfully
-2025-04-30 11:37:21,251 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-04-30 11:37:21,251 - __main__ - INFO - Serving file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-06 07:54:18,525 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 07:54:18,527 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 07:54:18,527 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 07:54:18,529 - __main__ - DEBUG - Including auth router
-2025-05-06 07:54:18,536 - __main__ - DEBUG - Including user router
-2025-05-06 07:54:18,537 - __main__ - DEBUG - Including analysis router
-2025-05-06 07:54:18,575 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-06 07:54:18,627 - __main__ - INFO - Starting application...
-2025-05-06 07:54:26,607 - __main__ - INFO - Database initialized
-2025-05-06 07:54:26,607 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-05-06 07:54:26,610 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-05-06 07:54:26,610 - __main__ - INFO - Loading model...
-2025-05-06 07:54:26,616 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-05-06 07:54:29,247 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-05-06 07:54:29,248 - __main__ - INFO - Model loaded successfully
-2025-05-06 07:57:17,352 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-06 07:57:17,357 - __main__ - INFO - Serving file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-06 07:57:47,183 - __main__ - INFO - Shutting down...
-2025-05-06 07:58:30,845 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 07:58:30,846 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 07:58:30,847 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 07:58:30,848 - __main__ - DEBUG - Including auth router
-2025-05-06 07:58:30,853 - __main__ - DEBUG - Including user router
-2025-05-06 07:58:30,854 - __main__ - DEBUG - Including analysis router
-2025-05-06 07:58:30,887 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-06 07:58:30,943 - __main__ - INFO - Starting application...
-2025-05-06 07:58:39,419 - __main__ - INFO - Database initialized
-2025-05-06 07:58:39,419 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-05-06 07:58:39,420 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-05-06 07:58:39,420 - __main__ - INFO - Loading model...
-2025-05-06 07:58:39,428 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-05-06 07:58:44,382 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-05-06 07:58:44,382 - __main__ - INFO - Model loaded successfully
-2025-05-06 07:58:44,383 - __main__ - INFO - Shutting down...
-2025-05-06 08:01:48,573 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 08:01:48,575 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 08:01:48,576 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 08:01:48,578 - __main__ - DEBUG - Including auth router
-2025-05-06 08:01:48,585 - __main__ - DEBUG - Including user router
-2025-05-06 08:01:48,588 - __main__ - DEBUG - Including analysis router
-2025-05-06 08:01:48,630 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-06 08:01:48,693 - __main__ - INFO - Starting application...
-2025-05-06 08:01:55,667 - __main__ - INFO - Database initialized
-2025-05-06 08:01:55,668 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-05-06 08:01:55,671 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-05-06 08:01:55,672 - __main__ - INFO - Loading model...
-2025-05-06 08:01:55,681 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-05-06 08:01:59,342 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-05-06 08:01:59,343 - __main__ - INFO - Model loaded successfully
-2025-05-06 13:04:38,529 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 13:04:38,531 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 13:04:38,538 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 13:04:38,539 - __main__ - DEBUG - Including auth router
-2025-05-06 13:04:38,543 - __main__ - DEBUG - Including user router
-2025-05-06 13:04:38,544 - __main__ - DEBUG - Including analysis router
-2025-05-06 13:04:38,577 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-06 13:04:38,629 - __main__ - INFO - Starting application...
-2025-05-06 13:08:21,028 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 13:08:21,033 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 13:08:21,034 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 13:08:21,037 - __main__ - DEBUG - Including auth router
-2025-05-06 13:08:21,042 - __main__ - DEBUG - Including user router
-2025-05-06 13:08:21,043 - __main__ - DEBUG - Including analysis router
-2025-05-06 13:08:21,070 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-06 13:08:21,112 - __main__ - INFO - Starting application...
-2025-05-06 13:08:34,070 - __main__ - INFO - Database initialized
-2025-05-06 13:08:34,070 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-05-06 13:08:34,128 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-05-06 13:08:34,128 - __main__ - INFO - Loading model...
-2025-05-06 13:08:34,382 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-05-06 13:08:39,952 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-05-06 13:08:39,952 - __main__ - INFO - Model loaded successfully
-2025-05-06 13:08:49,321 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-06 13:08:49,329 - __main__ - INFO - Serving file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-06 13:20:09,065 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 13:20:09,067 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 13:20:09,067 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 13:20:09,069 - __main__ - DEBUG - Including auth router
-2025-05-06 13:20:09,074 - __main__ - DEBUG - Including user router
-2025-05-06 13:20:09,075 - __main__ - DEBUG - Including analysis router
-2025-05-06 13:20:09,108 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-06 13:20:09,158 - __main__ - INFO - Starting application...
-2025-05-06 13:20:24,517 - __main__ - INFO - Database initialized
-2025-05-06 13:20:24,519 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-05-06 13:20:24,520 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-05-06 13:20:24,521 - __main__ - INFO - Loading model...
-2025-05-06 13:20:24,527 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-05-06 13:20:26,615 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-05-06 13:20:26,615 - __main__ - INFO - Model loaded successfully
-2025-05-06 13:21:34,405 - __main__ - INFO - Shutting down...
-2025-05-06 13:21:46,867 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 13:21:46,868 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 13:21:46,869 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 13:21:46,870 - __main__ - DEBUG - Including auth router
-2025-05-06 13:21:46,875 - __main__ - DEBUG - Including user router
-2025-05-06 13:21:46,876 - __main__ - DEBUG - Including analysis router
-2025-05-06 13:21:46,901 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-06 13:21:46,945 - __main__ - INFO - Starting application...
-2025-05-06 13:21:51,768 - __main__ - INFO - Database initialized
-2025-05-06 13:21:51,768 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-05-06 13:21:51,768 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-05-06 13:21:51,768 - __main__ - INFO - Loading model...
-2025-05-06 13:21:51,771 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-05-06 13:21:53,506 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-05-06 13:21:53,507 - __main__ - INFO - Model loaded successfully
-2025-05-06 13:21:57,210 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
-Traceback (most recent call last):
-  File "/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
-    version = _bcrypt.__about__.__version__
-AttributeError: module 'bcrypt' has no attribute '__about__'
-2025-05-06 13:21:57,219 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
-2025-05-06 13:21:57,221 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
-2025-05-06 13:22:02,845 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-06 13:22:02,846 - __main__ - INFO - Serving file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-06 14:08:14,848 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-05-06 14:08:14,849 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-05-06 14:08:14,849 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:116]
-2025-05-06 14:08:14,850 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-06 14:08:14,850 - python_multipart.multipart - DEBUG - Calling on_header_field with data[118:130]
-2025-05-06 14:08:14,850 - python_multipart.multipart - DEBUG - Calling on_header_value with data[132:141]
-2025-05-06 14:08:14,850 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-06 14:08:14,850 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-05-06 14:08:14,850 - python_multipart.multipart - DEBUG - Calling on_part_data with data[145:65536]
-2025-05-06 14:08:14,851 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:105020]
-2025-05-06 14:08:14,851 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-05-06 14:08:14,851 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-05-06 14:08:26,259 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-05-06 14:08:26,260 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-05-06 14:08:26,263 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:116]
-2025-05-06 14:08:26,263 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-06 14:08:26,263 - python_multipart.multipart - DEBUG - Calling on_header_field with data[118:130]
-2025-05-06 14:08:26,264 - python_multipart.multipart - DEBUG - Calling on_header_value with data[132:141]
-2025-05-06 14:08:26,264 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-06 14:08:26,264 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-05-06 14:08:26,265 - python_multipart.multipart - DEBUG - Calling on_part_data with data[145:162692]
-2025-05-06 14:08:26,265 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-05-06 14:08:26,265 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-05-06 14:08:30,027 - services.classification - DEBUG - Loading and preprocessing image
-2025-05-06 14:08:30,048 - PIL.PngImagePlugin - DEBUG - STREAM b'IHDR' 16 13
-2025-05-06 14:08:30,048 - PIL.PngImagePlugin - DEBUG - STREAM b'sRGB' 41 1
-2025-05-06 14:08:30,048 - PIL.PngImagePlugin - DEBUG - STREAM b'IDAT' 54 8192
-2025-05-06 14:08:30,060 - services.classification - DEBUG - Performing model inference
-2025-05-06 14:08:32,747 - services.classification - DEBUG - Generating classification data
-2025-05-06 14:08:33,283 - main - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-06 14:08:33,284 - main - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-06 14:08:33,284 - main - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-06 14:08:33,286 - main - DEBUG - Including auth router
-2025-05-06 14:08:33,297 - main - DEBUG - Including user router
-2025-05-06 14:08:33,298 - main - DEBUG - Including analysis router
-2025-05-06 14:11:08,401 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-05-06 14:11:08,402 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-05-06 14:11:08,402 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:134]
-2025-05-06 14:11:08,403 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-06 14:11:08,403 - python_multipart.multipart - DEBUG - Calling on_header_field with data[136:148]
-2025-05-06 14:11:08,404 - python_multipart.multipart - DEBUG - Calling on_header_value with data[150:160]
-2025-05-06 14:11:08,405 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-06 14:11:08,405 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-05-06 14:11:08,405 - python_multipart.multipart - DEBUG - Calling on_part_data with data[164:121668]
-2025-05-06 14:11:08,406 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-05-06 14:11:08,406 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-05-06 14:11:08,962 - routes.analysis - DEBUG - Received file: Solar-Shine-Bird-Dropping-Blurb3.jpg, size: 121504, content_type: image/jpeg
-2025-05-06 14:11:08,962 - routes.analysis - DEBUG - Starting image classification
-2025-05-06 14:11:08,962 - services.classification - DEBUG - Loading and preprocessing image
-2025-05-06 14:11:08,996 - services.classification - DEBUG - Performing model inference
-2025-05-06 14:11:09,187 - services.classification - DEBUG - Generating classification data
-2025-05-06 14:11:09,187 - routes.analysis - DEBUG - Classification complete: Bird-drop, confidence: 0.7760001420974731, time: 225ms
-2025-05-06 14:11:09,187 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-05-06 14:11:10,177 - routes.analysis - DEBUG - Database entry saved
-2025-05-24 10:36:47,127 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-24 10:36:47,129 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-24 10:36:47,129 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-24 10:36:47,130 - __main__ - DEBUG - Including auth router
-2025-05-24 10:36:47,136 - __main__ - DEBUG - Including user router
-2025-05-24 10:36:47,136 - __main__ - DEBUG - Including analysis router
-2025-05-24 10:36:47,177 - asyncio - DEBUG - Using selector: EpollSelector
-2025-05-24 10:36:47,230 - __main__ - INFO - Starting application...
-2025-05-24 10:36:52,391 - __main__ - INFO - Database initialized
-2025-05-24 10:36:52,395 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
-2025-05-24 10:36:52,403 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
-2025-05-24 10:36:52,403 - __main__ - INFO - Loading model...
-2025-05-24 10:36:53,052 - h5py._conv - DEBUG - Creating converter from 3 to 5
-2025-05-24 10:36:55,494 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
-2025-05-24 10:36:55,495 - __main__ - INFO - Model loaded successfully
-2025-05-24 10:37:07,020 - __main__ - DEBUG - Attempting to serve file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-24 10:37:07,025 - __main__ - INFO - Serving file: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app/static/index.html
-2025-05-24 10:38:45,059 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
-Traceback (most recent call last):
-  File "/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
-    version = _bcrypt.__about__.__version__
-AttributeError: module 'bcrypt' has no attribute '__about__'
-2025-05-24 10:38:45,073 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
-2025-05-24 10:38:45,076 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
-2025-05-24 10:39:04,535 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-05-24 10:39:04,536 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-05-24 10:39:04,536 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:116]
-2025-05-24 10:39:04,537 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-24 10:39:04,537 - python_multipart.multipart - DEBUG - Calling on_header_field with data[118:130]
-2025-05-24 10:39:04,537 - python_multipart.multipart - DEBUG - Calling on_header_value with data[132:141]
-2025-05-24 10:39:04,538 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-24 10:39:04,538 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-05-24 10:39:04,539 - python_multipart.multipart - DEBUG - Calling on_part_data with data[145:16384]
-2025-05-24 10:39:04,546 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:131618]
-2025-05-24 10:39:04,546 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-05-24 10:39:04,547 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-05-24 10:39:05,134 - services.classification - DEBUG - Loading and preprocessing image
-2025-05-24 10:39:05,180 - PIL.PngImagePlugin - DEBUG - STREAM b'IHDR' 16 13
-2025-05-24 10:39:05,182 - PIL.PngImagePlugin - DEBUG - STREAM b'sRGB' 41 1
-2025-05-24 10:39:05,182 - PIL.PngImagePlugin - DEBUG - STREAM b'IDAT' 54 8192
-2025-05-24 10:39:05,230 - services.classification - DEBUG - Performing model inference
-2025-05-24 10:39:09,011 - services.classification - DEBUG - Generating classification data
-2025-05-24 10:39:09,424 - main - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/setuptools/_vendor']
-2025-05-24 10:39:09,425 - main - INFO - Current working directory: /home/emmycode/Documents/doneTable/PROJ-solar-AI-local/app
-2025-05-24 10:39:09,425 - main - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
-2025-05-24 10:39:09,427 - main - DEBUG - Including auth router
-2025-05-24 10:39:09,442 - main - DEBUG - Including user router
-2025-05-24 10:39:09,446 - main - DEBUG - Including analysis router
-2025-05-24 10:41:05,769 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
-2025-05-24 10:41:05,771 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
-2025-05-24 10:41:05,773 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:152]
-2025-05-24 10:41:05,773 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-24 10:41:05,774 - python_multipart.multipart - DEBUG - Calling on_header_field with data[154:166]
-2025-05-24 10:41:05,775 - python_multipart.multipart - DEBUG - Calling on_header_value with data[168:178]
-2025-05-24 10:41:05,776 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
-2025-05-24 10:41:05,777 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
-2025-05-24 10:41:05,778 - python_multipart.multipart - DEBUG - Calling on_part_data with data[182:16384]
-2025-05-24 10:41:05,780 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:234329]
-2025-05-24 10:41:05,783 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
-2025-05-24 10:41:05,784 - python_multipart.multipart - DEBUG - Calling on_end with no data
-2025-05-24 10:41:06,270 - routes.analysis - DEBUG - Received file: bird-droppings-on-solar-panels-swindon-uk-768x1024.jpg, size: 250531, content_type: image/jpeg
-2025-05-24 10:41:06,270 - routes.analysis - DEBUG - Starting image classification
-2025-05-24 10:41:06,271 - services.classification - DEBUG - Loading and preprocessing image
-2025-05-24 10:41:06,319 - services.classification - DEBUG - Performing model inference
-2025-05-24 10:41:06,785 - services.classification - DEBUG - Generating classification data
-2025-05-24 10:41:06,787 - routes.analysis - DEBUG - Classification complete: Bird-drop, confidence: 0.7190861105918884, time: 516ms
-2025-05-24 10:41:06,788 - routes.analysis - DEBUG - Saving to HistoricalAnalysis for user_id: 6
-2025-05-24 10:41:07,326 - routes.analysis - DEBUG - Database entry saved
-2025-05-24 10:51:34,347 - __main__ - INFO - Shutting down...
+2026-02-18 11:40:56,118 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
+2026-02-18 11:40:56,119 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
+2026-02-18 11:41:05,779 - python_multipart.multipart - DEBUG - Calling on_part_begin with no data
+2026-02-18 11:41:05,780 - python_multipart.multipart - DEBUG - Calling on_header_field with data[42:61]
+2026-02-18 11:41:05,781 - python_multipart.multipart - DEBUG - Calling on_header_value with data[63:116]
+2026-02-18 11:41:05,781 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2026-02-18 11:41:05,782 - python_multipart.multipart - DEBUG - Calling on_header_field with data[118:130]
+2026-02-18 11:41:05,783 - python_multipart.multipart - DEBUG - Calling on_header_value with data[132:141]
+2026-02-18 11:41:05,783 - python_multipart.multipart - DEBUG - Calling on_header_end with no data
+2026-02-18 11:41:05,783 - python_multipart.multipart - DEBUG - Calling on_headers_finished with no data
+2026-02-18 11:41:05,783 - python_multipart.multipart - DEBUG - Calling on_part_data with data[145:16384]
+2026-02-18 11:41:05,784 - python_multipart.multipart - DEBUG - Calling on_part_data with data[0:138690]
+2026-02-18 11:41:05,784 - python_multipart.multipart - DEBUG - Calling on_part_end with no data
+2026-02-18 11:41:05,785 - python_multipart.multipart - DEBUG - Calling on_end with no data
+2026-02-18 11:41:06,272 - services.classification - DEBUG - Loading and preprocessing image
+2026-02-18 11:41:06,290 - PIL.PngImagePlugin - DEBUG - STREAM b'IHDR' 16 13
+2026-02-18 11:41:06,290 - PIL.PngImagePlugin - DEBUG - STREAM b'IDAT' 41 4096
+2026-02-18 11:41:06,299 - PIL.PngImagePlugin - DEBUG - STREAM b'IDAT' 154907 6
+2026-02-18 11:41:06,305 - services.classification - DEBUG - Performing model inference
+2026-02-18 11:41:09,218 - services.classification - DEBUG - Generating classification data
+2026-02-18 11:41:09,647 - main - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:41:09,648 - main - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:41:09,649 - main - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:41:09,650 - main - DEBUG - Including auth router
+2026-02-18 11:41:09,663 - main - DEBUG - Including user router
+2026-02-18 11:41:09,665 - main - DEBUG - Including analysis router
+2026-02-18 11:42:12,008 - __main__ - INFO - Shutting down...
+2026-02-18 11:42:20,376 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:42:20,377 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:42:20,377 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:42:20,378 - __main__ - DEBUG - Including auth router
+2026-02-18 11:42:20,384 - __main__ - DEBUG - Including user router
+2026-02-18 11:42:20,384 - __main__ - DEBUG - Including analysis router
+2026-02-18 11:42:20,409 - asyncio - DEBUG - Using selector: EpollSelector
+2026-02-18 11:42:20,450 - __main__ - INFO - Starting application...
+2026-02-18 11:42:25,937 - __main__ - INFO - Database initialized
+2026-02-18 11:42:25,937 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:42:25,938 - __main__ - INFO - Model exists at model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
+2026-02-18 11:42:25,938 - __main__ - INFO - Loading model...
+2026-02-18 11:42:25,945 - h5py._conv - DEBUG - Creating converter from 3 to 5
+2026-02-18 11:42:27,527 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:42:27,527 - __main__ - INFO - Model loaded successfully
+2026-02-18 11:42:55,909 - __main__ - INFO - Shutting down...
+2026-02-18 11:44:28,571 - __main__ - DEBUG - Python path: ['/home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app', '/home/emmycode/.pyenv/versions/3.9.18/lib/python39.zip', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/lib-dynload', '/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages']
+2026-02-18 11:44:28,572 - __main__ - INFO - Current working directory: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/app
+2026-02-18 11:44:28,573 - __main__ - INFO - Static directory contents: ['resetpassword.html', 'assets', 'otp.html', 'index.html', 'forgotpassword.html', 'signup.html', 'about.html']
+2026-02-18 11:44:28,575 - __main__ - DEBUG - Including auth router
+2026-02-18 11:44:28,580 - __main__ - DEBUG - Including user router
+2026-02-18 11:44:28,580 - __main__ - DEBUG - Including analysis router
+2026-02-18 11:44:28,605 - asyncio - DEBUG - Using selector: EpollSelector
+2026-02-18 11:44:28,645 - __main__ - INFO - Starting application...
+2026-02-18 11:44:33,613 - __main__ - INFO - Database initialized
+2026-02-18 11:44:33,613 - __main__ - DEBUG - Checking model at model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:44:33,614 - __main__ - INFO - Model not found at model/DEV-solar_panel_model-v2.h5. Downloading from Google Drive...
+2026-02-18 11:44:33,615 - utils.model_loader - INFO - Attempt 1/3: Downloading model from https://drive.google.com/uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download to model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:44:33,626 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): drive.google.com:443
+2026-02-18 11:44:35,279 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download HTTP/1.1" 200 None
+2026-02-18 11:44:35,886 - urllib3.connectionpool - DEBUG - https://drive.google.com:443 "GET /uc?id=1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3&export=download&confirm=t&uuid=69ac5aec-2af1-414f-928b-265c3c0cc703 HTTP/1.1" 303 0
+2026-02-18 11:44:35,897 - urllib3.connectionpool - DEBUG - Starting new HTTPS connection (1): doc-04-as-docs.googleusercontent.com:443
+2026-02-18 11:44:37,424 - urllib3.connectionpool - DEBUG - https://doc-04-as-docs.googleusercontent.com:443 "GET /docs/securesc/ha0ro937gcuc7l7deffksulhg5h7mbp1/p9thvb1l5a2ok1b3frjdqlk6ukf8k1pd/1771411425000/17417138775038028972/*/1TBkESLOuPn3_S7FVQ6Ci8GkmVZsZhIh3?e=download&uuid=69ac5aec-2af1-414f-928b-265c3c0cc703 HTTP/1.1" 200 178854752
+2026-02-18 11:45:41,480 - utils.model_loader - INFO - Model downloaded successfully: model/DEV-solar_panel_model-v2.h5, size: 178854752 bytes
+2026-02-18 11:45:41,481 - __main__ - INFO - Loading model...
+2026-02-18 11:45:41,483 - h5py._conv - DEBUG - Creating converter from 3 to 5
+2026-02-18 11:45:44,296 - utils.model_loader - INFO - Model loaded successfully from model/DEV-solar_panel_model-v2.h5
+2026-02-18 11:45:44,296 - __main__ - INFO - Model loaded successfully
+2026-02-18 11:46:12,457 - __main__ - INFO - Shutting down...

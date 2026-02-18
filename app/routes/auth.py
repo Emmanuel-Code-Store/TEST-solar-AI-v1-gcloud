@@ -135,7 +135,13 @@ async def reset_password_page():
         raise HTTPException(status_code=404, detail="Reset password page not found")
     return FileResponse(file_path)
 
+# @router.get("/logout")
+# async def logout(response: Response):
+#     response.delete_cookie("access_token")
+#     return {"message": "Logged out"}
+
 @router.get("/logout")
 async def logout(response: Response):
-    response.delete_cookie("access_token")
-    return {"message": "Logged out"}
+    redirect = RedirectResponse(url="/", status_code=303)
+    redirect.delete_cookie("access_token")
+    return redirect

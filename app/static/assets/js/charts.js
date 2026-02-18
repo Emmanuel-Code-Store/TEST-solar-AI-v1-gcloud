@@ -705,6 +705,18 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     }
 
+    // Add this to your main JS file
+    const checkResponse = (response) => {
+        if (response.status === 401 || response.redirected) {
+            window.location.href = "/"; // Force redirect if session is dead
+        }
+        return response;
+    };
+
+    checkResponse(fetch).catch(error => {
+        console.error('Error checking session:', error);
+    });
+    
     // --- Email Form ---
     const emailForm = document.getElementById("emailForm");
     if (emailForm) {

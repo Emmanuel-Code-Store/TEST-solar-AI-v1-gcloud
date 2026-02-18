@@ -43,11 +43,14 @@ def get_password_hash(password):
 
 async def get_current_user_from_cookie(request: Request, db: Session = Depends(get_db)):
     token = request.cookies.get("access_token")
+    
     if not token:
+        response = RedirectResponse(url="/", status_code=status.HTTP_303_SEE_OTHER)
+        response.delete_cookie("access_token")
         raise HTTPException(
-            status_code=status.HTTP_401_UNAUTHORIZED,
+            status_code=status.HTTP_303_SEE_OTHER,
             detail="Not authenticated",
-            headers={"WWW-Authenticate": "Bearer"},
+            headers={"Location": "/"} 
         )
     try:
         payload = jwt.decode(token, settings.SECRET_KEY, algorithms=[settings.ALGORITHM])
