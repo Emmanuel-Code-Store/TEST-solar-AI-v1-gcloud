@@ -143,11 +143,12 @@ try:
     logger.debug("Including user router")
     app.include_router(user.router)
     logger.debug("Including analysis router")
-    app.include_router(analysis.router) 
+    app.include_router(analysis.router)
 except ImportError as e:
     logger.error(f"Failed to include router: {str(e)}", exc_info=True)
     raise
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="127.0.0.1", port=8002)
+    port = int(os.environ.get("PORT", 8080))
+    uvicorn.run(app, host="0.0.0.0", port=port)
