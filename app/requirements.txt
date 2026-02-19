@@ -64,11 +64,9 @@ opt_einsum==3.4.0
 optree==0.14.1
 packaging==24.2
 pandas==2.2.3
-pandas_ta==0.3.14b0
 passlib==1.7.4
 pillow==10.4.0
 protobuf==4.25.6
-psycopg2==2.9.10
 psycopg2-binary==2.9.9
 pyasn1==0.6.1
 pycparser==2.22
