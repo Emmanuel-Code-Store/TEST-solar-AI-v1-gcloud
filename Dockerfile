@@ -22,13 +22,13 @@ RUN apt-get update && apt-get install -y \
 
 
 # Copy requirements first (for caching)
-COPY requirements.txt .
+COPY app/requirements.txt .
 
 # Install Python dependencies
 RUN pip install --upgrade pip && pip install -r requirements.txt
 
 # Copy project
-COPY . .
+COPY app/ .
 
 # Expose port
 EXPOSE 8000
