@@ -267,15 +267,30 @@ document.addEventListener('DOMContentLoaded', () => {
     startCameraButton.addEventListener('click', async () => {
         if (!mediaStream) {
             try {
-                mediaStream = await navigator.mediaDevices.getUserMedia({ video: true });
+                mediaStream = await navigator.mediaDevices.getUserMedia({ 
+                    video: { facingMode: 'environment' } 
+                });
                 webcamVideo.srcObject = mediaStream;
                 webcamVideo.classList.remove('hidden');
                 captureButton.classList.remove('hidden');
                 stopCameraButton.classList.remove('hidden');
                 startCameraButton.classList.add('hidden');
+                showToast('success', 'Webcam opened successfully!');
             } catch (error) {
                 console.error('Error accessing webcam:', error);
-                showToast('error', 'Could not access webcam. Please ensure you have granted permission.');
+                let errorMessage = 'Could not access webcam. Please ensure you have granted permission.';
+                
+                if (error.name === 'NotAllowedError') {
+                    errorMessage = 'Camera permission denied. Please allow camera access in browser settings.';
+                } else if (error.name === 'NotFoundError') {
+                    errorMessage = 'No camera device found. Please check your device.';
+                } else if (error.name === 'NotReadableError') {
+                    errorMessage = 'Camera is in use by another application. Please close it and try again.';
+                } else if (error.name === 'SecurityError') {
+                    errorMessage = 'Camera access requires HTTPS or localhost. Please use a secure connection.';
+                }
+                
+                showToast('error', errorMessage);
             }
         }
     });
@@ -328,7 +343,7 @@ document.addEventListener('DOMContentLoaded', () => {
         progressContainer.classList.remove('hidden');
         progressBar.style.width = '30%';
         try {
-            const response = await fetch("/analysis/webcam-classify/", {
+            const response = await fetch("/api/v1/analysis/webcam-classify", {
                 method: "POST",
                 body: formData,
                 credentials: 'include'
@@ -337,7 +352,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!response.ok) {
                 if (response.status === 401) {
                     showToast('error', 'Authentication failed. Please log in again.');
-                    setTimeout(() => window.location.href = '/auth/login', 1500);
+                    setTimeout(() => window.location.href = '/static/index.html', 1500);
                     return;
                 }
                 const errorData = await response.json();
@@ -416,7 +431,7 @@ document.addEventListener('DOMContentLoaded', () => {
                 confidenceCell.textContent = (record.confidence * 100).toFixed(2) + '%';
                 const timeCell = row.insertCell();
                 timeCell.classList.add('p-4', 'align-middle');
-                timeCell.textContent = record.time_elapsed;
+                timeCell.textContent = (record.time_elapsed / 1000).toFixed(2) + 's';
                 const actionsCell = row.insertCell();
                 actionsCell.classList.add('p-4', 'align-middle');
                 const detailsButton = document.createElement('button');
@@ -440,7 +455,7 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     function fetchUpdatedHistory() {
-        fetch('/analysis/history/', {
+        fetch('/api/v1/user/analyse-history', {
             method: 'GET',
             headers: { 'Content-Type': 'application/json' },
             credentials: 'include'
@@ -449,14 +464,18 @@ document.addEventListener('DOMContentLoaded', () => {
                 if (!response.ok) {
                     if (response.status === 401) {
                         showToast('error', 'Authentication failed. Please log in again.');
-                        setTimeout(() => window.location.href = '/auth/login', 1500);
+                        setTimeout(() => window.location.href = '/static/index.html', 1500);
                     }
                     throw new Error('Failed to fetch history');
                 }
                 return response.json();
             })
             .then(data => {
-                if (data) populateHistoryTable(data);
+                if (data && data.history) {
+                    populateHistoryTable(data.history);
+                } else {
+                    populateHistoryTable([]);
+                }
             })
             .catch(error => {
                 console.error('Error fetching history:', error);
@@ -514,7 +533,7 @@ document.addEventListener('DOMContentLoaded', () => {
         progressContainer.classList.remove('hidden');
         progressBar.style.width = '30%';
         try {
-            const response = await fetch('/analysis/classify/', {
+            const response = await fetch("/api/v1/analysis/classify", {
                 method: 'POST',
                 body: formData,
                 credentials: 'include'
@@ -523,7 +542,7 @@ document.addEventListener('DOMContentLoaded', () => {
             if (!response.ok) {
                 if (response.status === 401) {
                     showToast('error', 'Authentication failed. Please log in again.');
-                    setTimeout(() => window.location.href = '/auth/login', 1500);
+                    setTimeout(() => window.location.href = '/static/index.html', 1500);
                 } else {
                     const errorData = await response.json();
                     showToast('error', `Classification failed: ${errorData.detail || response.statusText}`);
@@ -700,7 +719,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const logoutBtn = document.getElementById("logoutBtn");
     if (logoutBtn) {
         logoutBtn.addEventListener("click", () => {
-            fetch("/auth/logout", { credentials: "include" })
+            fetch("/api/v1/auth/logout", { credentials: "include" })
                 .then(() => window.location.href = "/index.html");
         });
     }
@@ -723,7 +742,7 @@ document.addEventListener('DOMContentLoaded', () => {
         emailForm.addEventListener("submit", e => {
             e.preventDefault();
             const form = new FormData(e.target);
-            fetch("/analysis/send-result", {
+            fetch("/api/v1/analysis/send-result", {
                 method: "POST",
                 body: form,
                 credentials: "include"

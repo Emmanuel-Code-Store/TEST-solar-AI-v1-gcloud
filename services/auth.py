@@ -8,6 +8,7 @@ from authlib.integrations.starlette_client import OAuth
 from database.models import User
 from database.session import get_db
 from config.settings import settings, config
+from fastapi.responses import RedirectResponse
 
 pwd_context = CryptContext(schemes=["bcrypt"], deprecated="auto")
 oauth2_scheme = OAuth2PasswordBearer(tokenUrl="token")

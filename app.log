@@ -1,0 +1,11 @@
+2026-02-20 11:05:38,479 - app.core.logging - DEBUG - Serving file: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/templates/analyse.html
+2026-02-20 11:15:00,823 - app.core.logging - DEBUG - Serving file: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/templates/analyse.html
+2026-02-20 11:15:44,299 - app.core.logging - DEBUG - Serving file: /home/emmycode/Documents/doneTable/fix/PROJ-test-solar-AI-local-v1-fast_api/static/index.html
+2026-02-20 11:16:24,289 - passlib.handlers.bcrypt - WARNING - (trapped) error reading bcrypt version
+Traceback (most recent call last):
+  File "/home/emmycode/.pyenv/versions/3.9.18/lib/python3.9/site-packages/passlib/handlers/bcrypt.py", line 620, in _load_backend_mixin
+    version = _bcrypt.__about__.__version__
+AttributeError: module 'bcrypt' has no attribute '__about__'
+2026-02-20 11:16:24,290 - passlib.handlers.bcrypt - DEBUG - detected 'bcrypt' backend, version '<unknown>'
+2026-02-20 11:16:24,292 - passlib.handlers.bcrypt - DEBUG - 'bcrypt' backend lacks $2$ support, enabling workaround
+2026-02-20 11:18:13,342 - app.core.logging - INFO - Shutting down...

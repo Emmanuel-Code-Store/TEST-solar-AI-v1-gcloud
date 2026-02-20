@@ -107,7 +107,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (!isValid) return;
 
             try {
-                const response = await fetch('/auth/token', {
+                const response = await fetch('/api/v1/auth/token', {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ username, password }),
@@ -117,7 +117,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
                 if (response.ok) {
                     showToast('info', 'Login Successful!');
-                    window.location.href = '/analysis/analyse';
+                    window.location.href = '/analyse';
                     loginForm.reset();
                 } else {
                     const detail = data.detail || 'Login failed';
@@ -206,7 +206,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
             if (isValid) {
                 try {
-                    const response = await fetch('/auth/users/', {
+                    const response = await fetch('/api/v1/auth/users', {
                         method: 'POST',
                         headers: {
                             'Content-Type': 'application/json',
@@ -222,7 +222,7 @@ document.addEventListener('DOMContentLoaded', function () {
                     if (response.ok) {
                         showToast('success', 'Account created successfully! Please log in.');
                         signupForm.reset();
-                        window.location.href = '/auth/login';
+                        window.location.href = '/static/index.html';
                     } else {
                         const errorData = await response.json();
                         showToast('error', `Signup failed: ${errorData.detail}`);
@@ -254,7 +254,7 @@ document.addEventListener('DOMContentLoaded', function () {
             if (isValid) {
                 localStorage.setItem('userEmail', email.value);
                 generateOTP();
-                window.location.href = '/auth/otp';
+                window.location.href = '/static/otp.html';
                 startOtpTimer();
             }
         });
@@ -365,7 +365,7 @@ document.addEventListener('DOMContentLoaded', function () {
             }
             if (isValid) {
                 try {
-                    const response = await fetch('/auth//', {
+                    const response = await fetch('/api/v1/auth/reset-password', {
                         method: 'POST',
                         headers: {
                             'Content-Type': 'application/json',
@@ -384,7 +384,7 @@ document.addEventListener('DOMContentLoaded', function () {
                         localStorage.removeItem('userEmail');
                         generatedOTP = '';
                         otpForm.reset();
-                        window.location.href = '/auth/login';
+                        window.location.href = '/static/index.html';
                     } else {
                         const errorData = await response.json();
                         showToast('error', `Password Reset failed: ${errorData.detail}`);
