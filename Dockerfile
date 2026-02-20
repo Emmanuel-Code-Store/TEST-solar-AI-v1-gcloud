@@ -25,20 +25,25 @@ RUN apt-get update && apt-get install -y \
 COPY requirements.txt .
 
 # Upgrade pip and install Python dependencies
-RUN pip install --upgrade pip
-RUN pip install -r requirements.txt
+RUN pip install --upgrade pip && \
+    pip install -r requirements.txt
 
-# Copy all project files into container
+# Copy all project files into container (legacy dirs excluded by .dockerignore)
 COPY . .
 
 # Ensure artifact directories exist
-RUN mkdir -p /app/ml_artifacts /app/data /app/app
+RUN mkdir -p /app/ml_artifacts /app/data /app/app /app/logs
+
+# Create non-root user for security
+RUN useradd -m -u 1000 appuser && chown -R appuser:appuser /app
+USER appuser
 
 # Expose the port Cloud Run will use
 EXPOSE 8080
 
-# Run FastAPI with uvicorn using the PORT environment variable
-RUN chmod +x start.sh
+# Health check
+HEALTHCHECK --interval=30s --timeout=10s --start-period=40s --retries=3 \
+  CMD python -c "import urllib.request; urllib.request.urlopen('http://localhost:8080/health').read()" || exit 1
 
-# Default command
-CMD ["python", "main.py"]
+# Run FastAPI with uvicorn using the PORT environment variable
+CMD exec python main.py

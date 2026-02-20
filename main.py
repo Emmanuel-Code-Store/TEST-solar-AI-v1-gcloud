@@ -175,11 +175,23 @@ if __name__ == "__main__":
     
     port = int(os.environ.get("PORT", 8080))
     logger.info(f"Starting server on port {port}")
+    logger.info(f"Static directory: {os.path.abspath('static')}")
+    logger.info(f"Templates directory: {os.path.abspath('templates')}")
     
-    uvicorn.run(
-        "main:app",
-        host="0.0.0.0",
-        port=port,
-        log_level="debug"
-    )
+    # Verify required directories exist
+    if not os.path.exists('static'):
+        logger.error("ERROR: static directory not found!")
+    if not os.path.exists('templates'):
+        logger.error("ERROR: templates directory not found!")
+    
+    try:
+        uvicorn.run(
+            "main:app",
+            host="0.0.0.0",
+            port=port,
+            log_level="info"
+        )
+    except Exception as e:
+        logger.error(f"Failed to start server: {str(e)}", exc_info=True)
+        sys.exit(1)
 
