@@ -41,3 +41,18 @@ utils/
 # Tests & docs (optional)
 tests/
 docs/
+
+
+
+.venv
+venv/
+.git
+.gitignore
+model/
+ml_artifacts/
+data/
+logs/
+*.pt
+*.pth
+*.h5
+*.onnx
