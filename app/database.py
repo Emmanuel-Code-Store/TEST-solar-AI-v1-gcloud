@@ -5,7 +5,7 @@ from sqlalchemy.ext.declarative import declarative_base as db_declarative_base
 from datetime import datetime
 from app.core.config import settings
 
-# Create declarative base for models
+# Create declarative base for model
 Base = declarative_base()
 
 # Database connection
