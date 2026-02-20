@@ -6,6 +6,7 @@ Serves ML model endpoints and web interface for solar panel condition classifica
 import logging
 import os
 import sys
+import asyncio
 from contextlib import asynccontextmanager
 from pathlib import Path
 
@@ -29,38 +30,57 @@ logger.debug(f"Python path: {sys.path}")
 # ---- LIFESPAN ----
 @asynccontextmanager
 async def lifespan(app: FastAPI):
-    """Application startup and shutdown events"""
-    logger.info("Starting application...")
+    """Application startup and shutdown events.
 
-    # ---- DATABASE INIT ----
-    try:
-        init_db()
-        logger.info("Database initialized")
-    except Exception as e:
-        logger.error(f"Database initialization failed: {str(e)}", exc_info=True)
+    Initialization of heavy resources (database, model download/load)
+    is done in a background task so the server process can bind to the
+    configured port immediately. This prevents Cloud Run timing out
+    while waiting for the container to start listening.
+    """
+    logger.info("Starting application (background init)...")
 
-    # ---- MODEL INIT ----
-    try:
-        logger.debug(f"Checking model at {settings.MODEL_PATH}")
+    async def _background_init():
+        try:
+            loop = asyncio.get_running_loop()
 
-        if not os.path.exists(settings.MODEL_PATH):
-            logger.info("Model not found. Downloading...")
-            download_model_from_drive(settings.MODEL_FILE_ID, settings.MODEL_PATH, retries=3)
+            # Initialize DB in a thread to avoid blocking the event loop
+            try:
+                await loop.run_in_executor(None, init_db)
+                logger.info("Database initialized (background)")
+            except Exception as e:
+                logger.error(f"Database initialization failed: {str(e)}", exc_info=True)
 
-        elif os.path.getsize(settings.MODEL_PATH) < 1_000_000:
-            logger.warning("Model too small. Redownloading...")
-            os.remove(settings.MODEL_PATH)
-            download_model_from_drive(settings.MODEL_FILE_ID, settings.MODEL_PATH, retries=3)
+            # Model setup and loading (performed in executor)
+            def _prepare_and_load_model():
+                try:
+                    logger.debug(f"Checking model at {settings.MODEL_PATH}")
 
-        else:
-            logger.info(f"Model exists. Size: {os.path.getsize(settings.MODEL_PATH)} bytes")
+                    if not os.path.exists(settings.MODEL_PATH):
+                        logger.info("Model not found. Downloading...")
+                        download_model_from_drive(settings.MODEL_FILE_ID, settings.MODEL_PATH, retries=3)
 
-        logger.info("Loading model...")
-        load_model_from_path(settings.MODEL_PATH)
-        logger.info("Model loaded successfully")
+                    elif os.path.getsize(settings.MODEL_PATH) < 1_000_000:
+                        logger.warning("Model too small. Redownloading...")
+                        os.remove(settings.MODEL_PATH)
+                        download_model_from_drive(settings.MODEL_FILE_ID, settings.MODEL_PATH, retries=3)
 
-    except Exception as e:
-        logger.error(f"Model initialization failed: {str(e)}", exc_info=True)
+                    else:
+                        logger.info(f"Model exists. Size: {os.path.getsize(settings.MODEL_PATH)} bytes")
+
+                    logger.info("Loading model...")
+                    load_model_from_path(settings.MODEL_PATH)
+                    logger.info("Model loaded successfully (background)")
+
+                except Exception as e:
+                    logger.error(f"Model initialization failed: {str(e)}", exc_info=True)
+
+            await loop.run_in_executor(None, _prepare_and_load_model)
+
+        except Exception as e:
+            logger.error(f"Background initialization failed: {str(e)}", exc_info=True)
+
+    # start background initialization but don't await it here
+    asyncio.create_task(_background_init())
 
     yield
 
